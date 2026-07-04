@@ -10,7 +10,3 @@ elif(marks >= 60 and marks <70):
     print("C")
 else:
     print("fail")
-    
-    
-   
-    
